@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6.0",
-  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-0.6.0.apk",
-  "sha256": "aef7caa12eaecde2875fa885af2559518a05a5bdde747acf5f04218355b0f69d",
-  "notes": "An hourly reminder to get up and stretch, on your phone and watch, with your own hours."
+  "versionCode": 9,
+  "versionName": "0.7.0",
+  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-0.7.0.apk",
+  "sha256": "2dd5c5151531d59e2af1b0237695425cc02cefb61ceb77e3231e335e951967a7",
+  "notes": "Measure your heart rate from the phone, arrange the cards on the first page, two columns on foldables, and buttons that show when they are pressed."
 }
