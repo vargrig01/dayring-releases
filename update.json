@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.8.0",
-  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-0.8.0.apk",
-  "sha256": "69315518352e927d84037424883313145f03fa1c5f967fe4ce73fe50d5473721",
-  "notes": "A tougher heart rate gauge with a countdown, a get up and move screen on the watch, real buttons everywhere, and updates that carry on if the connection drops."
+  "versionCode": 11,
+  "versionName": "0.9.0",
+  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-0.9.0.apk",
+  "sha256": "56ceb7f0362f7c9e151d4dceae14b59502d740bcd0d69efea8492416e53480a3",
+  "notes": "New: a workout coach on the phone and the watch. Tap Go and it tells you what to do, asks how it feels and builds the workout from your answers. The watch can come and get you at your workout time. Update both the phone and the watch."
 }
