@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4.0",
-  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-0.4.0.apk",
-  "sha256": "15c29d81ae49ee60133974c2d3fe6f00386c80e67eb4a035d8e63e20ae2e5d7b",
-  "notes": "New look with tiles on Today, a walk timer, step counts and home screen widgets."
+  "versionCode": 5,
+  "versionName": "0.5.0",
+  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-0.5.0.apk",
+  "sha256": "8082d8cd49cb1b19704ad99a2fa62d2ecaaec22ca730c93700d34cb815da5865",
+  "notes": "Works with the new Marzank watch app: start a walk on your watch and see your heart rate live."
 }
