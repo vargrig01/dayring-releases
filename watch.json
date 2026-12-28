@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5.0",
-  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-watch-0.5.0.apk",
-  "sha256": "0ad412d5434ef8535ac8d1efcbd4eb802b41c9d596d1e7173282f4201551d6f0",
-  "notes": "Works with the new Marzank watch app: start a walk on your watch and see your heart rate live."
+  "versionCode": 6,
+  "versionName": "0.6.0",
+  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-watch-0.6.0.apk",
+  "sha256": "776d10be7d1e98637bb90d8417b26f2381d824d336e12e8b330a276c4c7d7e3a",
+  "notes": "An hourly reminder to get up and stretch, on your phone and watch, with your own hours."
 }
