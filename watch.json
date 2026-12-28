@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.7.0",
-  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-watch-0.7.0.apk",
-  "sha256": "cfd5856d80397bea65f359564c2bb0ac9311d0e6cb28a93dd06c627ef9696002",
-  "notes": "Measure your heart rate from the phone, arrange the cards on the first page, two columns on foldables, and buttons that show when they are pressed."
+  "versionCode": 10,
+  "versionName": "0.8.0",
+  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-watch-0.8.0.apk",
+  "sha256": "c79f3939a46e3a93275c7c6ec39917d266498f07a7823bea58f29a840d404940",
+  "notes": "A tougher heart rate gauge with a countdown, a get up and move screen on the watch, real buttons everywhere, and updates that carry on if the connection drops."
 }
