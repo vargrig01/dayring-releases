@@ -9,11 +9,11 @@ echo  This puts Marzank on your Galaxy Watch. Your PC and watch must be on the s
 echo.
 if not exist "platform-tools\adb.exe" (
   echo  Getting Google's Android tools...
-  curl.exe -fL -o tools.zip https://dl.google.com/android/repository/platform-tools-latest-windows.zip || goto fail
+  curl.exe -fL --retry 6 --retry-delay 5 -o tools.zip https://dl.google.com/android/repository/platform-tools-latest-windows.zip || goto fail
   tar.exe -xf tools.zip || goto fail
 )
 echo  Getting Marzank for the watch...
-curl.exe -fL -o marzank-watch.apk https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-watch-0.5.0.apk || goto fail
+curl.exe -fL --retry 6 --retry-delay 5 -o marzank-watch.apk https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-watch-0.5.0.apk || goto fail
 certutil -hashfile marzank-watch.apk SHA256 | findstr /i "0ad412d5434ef8535ac8d1efcbd4eb802b41c9d596d1e7173282f4201551d6f0" >nul || (echo  The download does not match. Stopping. & goto fail)
 set "ADB=%DIR%\platform-tools\adb.exe"
 echo.
