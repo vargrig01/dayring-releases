@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.9.1",
-  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-watch-0.9.1.apk",
-  "sha256": "8ab896e76a6ad9e2483212e3f570cf7991edece26b597549384ea9d7d0c24353",
-  "notes": "New: measure your heart rate from the watch. Tap the Heart tile, hold still, and the number also goes to your phone."
+  "versionCode": 13,
+  "versionName": "0.9.2",
+  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-watch-0.9.2.apk",
+  "sha256": "884dd767f6f8ef3e9792d2246618a5e6f37e191378dc7ffc23dbe42faa20c663",
+  "notes": "New: your last heart rate stays on screen until the next one. The watch can measure every 30 minutes by itself: turn it on in the watch's new Settings. Updates moved to the bottom of Settings, and there is a new icon."
 }
