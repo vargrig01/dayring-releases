@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.9.3",
-  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-watch-0.9.3.apk",
-  "sha256": "acb983e1370fa8ced75e37a6b88fd9c80fb15a3d5c122daaa7ef48442d19c403",
-  "notes": "The step count keeps moving as you walk, and tapping Steps counts again."
+  "versionCode": 15,
+  "versionName": "0.9.4",
+  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-watch-0.9.4.apk",
+  "sha256": "379f26fd37a6fabc0dc6fac9041fbf2d72a27eb2ed8e2657593249ecc94b7b99",
+  "notes": "The phone and the watch now share one step count. Update both."
 }

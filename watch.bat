@@ -13,8 +13,8 @@ if not exist "platform-tools\adb.exe" (
   tar.exe -xf tools.zip || goto fail
 )
 echo  Getting Marzank for the watch...
-curl.exe -fL --retry 6 --retry-delay 5 -o marzank-watch.apk https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-watch-0.9.3.apk || goto fail
-certutil -hashfile marzank-watch.apk SHA256 | findstr /i "acb983e1370fa8ced75e37a6b88fd9c80fb15a3d5c122daaa7ef48442d19c403" >nul || (echo  The download does not match. Stopping. & goto fail)
+curl.exe -fL --retry 6 --retry-delay 5 -o marzank-watch.apk https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-watch-0.9.4.apk || goto fail
+certutil -hashfile marzank-watch.apk SHA256 | findstr /i "379f26fd37a6fabc0dc6fac9041fbf2d72a27eb2ed8e2657593249ecc94b7b99" >nul || (echo  The download does not match. Stopping. & goto fail)
 set "ADB=%DIR%\platform-tools\adb.exe"
 echo.
 echo  On the watch: Settings, Developer options, Wireless debugging, Pair new device.
