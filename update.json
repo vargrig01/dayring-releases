@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.9.4",
-  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-0.9.4.apk",
-  "sha256": "67cdbb24b96ad755e786e44e121a8492ea2d0081088ecc5ce91048a31ef0e2ac",
-  "notes": "The phone and the watch now share one step count. Update both."
+  "versionCode": 17,
+  "versionName": "0.9.6",
+  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-0.9.6.apk",
+  "sha256": "5ee1d6a2c721747685d86a787f69ca32ccf306c2816426cf452e71f6ab2edfae",
+  "notes": "Walks now show your miles and a map, with an update at every mile. New logo and Carbon red colors, a watch tile, and get up reminders only after an hour of sitting. Update both your phone and your watch."
 }
