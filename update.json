@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.9.6",
-  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-0.9.6.apk",
-  "sha256": "5ee1d6a2c721747685d86a787f69ca32ccf306c2816426cf452e71f6ab2edfae",
-  "notes": "Walks now show your miles and a map, with an update at every mile. New logo and Carbon red colors, a watch tile, and get up reminders only after an hour of sitting. Update both your phone and your watch."
+  "versionCode": 18,
+  "versionName": "0.9.7",
+  "url": "https://raw.githubusercontent.com/vargrig01/dayring-releases/main/marzank-0.9.7.apk",
+  "sha256": "ea4c7e5a333122e42751e496ff9c33bde86d83275ed34def4219da4b3635843d",
+  "notes": "The get up reminder now shows your day: when you sat and when you were on your feet. It gives you one stretch, and you can start two minutes, wait ten, or skip from the notification. The watch shows the stretch too."
 }
